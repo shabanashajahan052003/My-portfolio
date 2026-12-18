@@ -39,7 +39,7 @@ const journey = [
   {
     icon: "🚀",
     title: "Front End Developer intern",
-    description: "Valoriz Digital (May 2026 – Present)",
+    description: "Valoriz Digital (Aug 2026 - Nov 2026)",
     category: "Internship",
   },
 ];
