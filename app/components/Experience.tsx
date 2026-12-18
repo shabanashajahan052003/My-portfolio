@@ -32,7 +32,7 @@ const experiences = [
     title: "FrontEnd Developer intern",
     company: "Valoriz Digital",
     location: "Trivandrum",
-    period: "May 2026 – Present",
+    period: "Aug 2026 – Nov 2026",
     type: "Full-time",
     bullets: [
       "Developed responsive and user-focused web interfaces using HTML5, CSS3, JavaScript, React.js, Next.js, TypeScript, and Tailwind CSS.",
